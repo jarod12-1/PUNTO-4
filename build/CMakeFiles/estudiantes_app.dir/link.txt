@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/estudiantes_app.dir/src/main.cpp.o CMakeFiles/estudiantes_app.dir/src/Estudiante.cpp.o  -o estudiantes_app 

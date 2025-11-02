@@ -1,0 +1,32 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/Estudiante.h
+string
+-
+
+/home/jarid/alse_gl/ALSE-1/ALSE-1/EstudiantesProject/src/Estudiante.cpp
+Estudiante.h
+/home/jarid/alse_gl/ALSE-1/ALSE-1/EstudiantesProject/src/Estudiante.h
+sstream
+-
+iomanip
+-
+
+/home/jarid/alse_gl/ALSE-1/ALSE-1/EstudiantesProject/src/main.cpp
+iostream
+-
+vector
+-
+fstream
+-
+memory
+-
+Estudiante.h
+/home/jarid/alse_gl/ALSE-1/ALSE-1/EstudiantesProject/src/Estudiante.h
+

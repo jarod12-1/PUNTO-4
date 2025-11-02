@@ -1,0 +1,124 @@
+\hypertarget{classEstudiante}{}\doxysection{Estudiante Class Reference}
+\label{classEstudiante}\index{Estudiante@{Estudiante}}
+
+
+Representa un estudiante con información académica.  
+
+
+
+
+{\ttfamily \#include $<$Estudiante.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classEstudiante_a5e20ee344290ac8debc117c8a55ef6b0}{Estudiante}} (const std\+::string \&nombre, int programa, int id, float promedio, int creditos\+Aprobados)
+\begin{DoxyCompactList}\small\item\em Constructor que inicializa todos los atributos. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEstudiante_a353cad8c34379fc259729118d2e55e59}{registrar\+Nota}} (float nota, int creditos)
+\begin{DoxyCompactList}\small\item\em Registra una nueva nota y actualiza el promedio ponderado. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classEstudiante_a287d6c1e0b07cd7794e621b902f71812}{agregar\+Creditos}} (int creditos)
+\begin{DoxyCompactList}\small\item\em Incrementa el número total de créditos aprobados. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classEstudiante_aaec328a93472f552ee647369562a1fd6}{obtener\+Resumen}} () const
+\begin{DoxyCompactList}\small\item\em Devuelve un resumen con nombre, id, promedio y créditos. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classEstudiante_a1201feadd6a2072e873407c48829b8a7}{cumple\+Requisitos\+Grado}} (int creditos\+Requeridos) const
+\begin{DoxyCompactList}\small\item\em Indica si cumple los requisitos para graduarse. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Representa un estudiante con información académica. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classEstudiante_a5e20ee344290ac8debc117c8a55ef6b0}\label{classEstudiante_a5e20ee344290ac8debc117c8a55ef6b0}} 
+\index{Estudiante@{Estudiante}!Estudiante@{Estudiante}}
+\index{Estudiante@{Estudiante}!Estudiante@{Estudiante}}
+\doxysubsubsection{\texorpdfstring{Estudiante()}{Estudiante()}}
+{\footnotesize\ttfamily Estudiante\+::\+Estudiante (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{nombre,  }\item[{int}]{programa,  }\item[{int}]{id,  }\item[{float}]{promedio,  }\item[{int}]{creditos\+Aprobados }\end{DoxyParamCaption})}
+
+
+
+Constructor que inicializa todos los atributos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nombre} & Nombre del estudiante. \\
+\hline
+{\em programa} & Código del programa académico. \\
+\hline
+{\em id} & Identificador del estudiante. \\
+\hline
+{\em promedio} & Promedio inicial. \\
+\hline
+{\em creditos\+Aprobados} & Créditos aprobados inicialmente. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classEstudiante_a287d6c1e0b07cd7794e621b902f71812}\label{classEstudiante_a287d6c1e0b07cd7794e621b902f71812}} 
+\index{Estudiante@{Estudiante}!agregarCreditos@{agregarCreditos}}
+\index{agregarCreditos@{agregarCreditos}!Estudiante@{Estudiante}}
+\doxysubsubsection{\texorpdfstring{agregarCreditos()}{agregarCreditos()}}
+{\footnotesize\ttfamily void Estudiante\+::agregar\+Creditos (\begin{DoxyParamCaption}\item[{int}]{creditos }\end{DoxyParamCaption})}
+
+
+
+Incrementa el número total de créditos aprobados. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em creditos} & Créditos a agregar. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classEstudiante_a1201feadd6a2072e873407c48829b8a7}\label{classEstudiante_a1201feadd6a2072e873407c48829b8a7}} 
+\index{Estudiante@{Estudiante}!cumpleRequisitosGrado@{cumpleRequisitosGrado}}
+\index{cumpleRequisitosGrado@{cumpleRequisitosGrado}!Estudiante@{Estudiante}}
+\doxysubsubsection{\texorpdfstring{cumpleRequisitosGrado()}{cumpleRequisitosGrado()}}
+{\footnotesize\ttfamily bool Estudiante\+::cumple\+Requisitos\+Grado (\begin{DoxyParamCaption}\item[{int}]{creditos\+Requeridos }\end{DoxyParamCaption}) const}
+
+
+
+Indica si cumple los requisitos para graduarse. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em creditos\+Requeridos} & Créditos necesarios para graduarse. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si ha aprobado $>$= creditos\+Requeridos. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classEstudiante_aaec328a93472f552ee647369562a1fd6}\label{classEstudiante_aaec328a93472f552ee647369562a1fd6}} 
+\index{Estudiante@{Estudiante}!obtenerResumen@{obtenerResumen}}
+\index{obtenerResumen@{obtenerResumen}!Estudiante@{Estudiante}}
+\doxysubsubsection{\texorpdfstring{obtenerResumen()}{obtenerResumen()}}
+{\footnotesize\ttfamily std\+::string Estudiante\+::obtener\+Resumen (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Devuelve un resumen con nombre, id, promedio y créditos. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string con el resumen. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classEstudiante_a353cad8c34379fc259729118d2e55e59}\label{classEstudiante_a353cad8c34379fc259729118d2e55e59}} 
+\index{Estudiante@{Estudiante}!registrarNota@{registrarNota}}
+\index{registrarNota@{registrarNota}!Estudiante@{Estudiante}}
+\doxysubsubsection{\texorpdfstring{registrarNota()}{registrarNota()}}
+{\footnotesize\ttfamily void Estudiante\+::registrar\+Nota (\begin{DoxyParamCaption}\item[{float}]{nota,  }\item[{int}]{creditos }\end{DoxyParamCaption})}
+
+
+
+Registra una nueva nota y actualiza el promedio ponderado. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nota} & Nota obtenida. \\
+\hline
+{\em creditos} & Créditos de la asignatura. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+include/\mbox{\hyperlink{Estudiante_8h}{Estudiante.\+h}}\end{DoxyCompactItemize}

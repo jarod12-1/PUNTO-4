@@ -1,0 +1,3 @@
+/home/jarid/alse_gl/ALSE-1/ALSE-1/EstudiantesProject/build/CMakeFiles/rebuild_cache.dir
+/home/jarid/alse_gl/ALSE-1/ALSE-1/EstudiantesProject/build/CMakeFiles/edit_cache.dir
+/home/jarid/alse_gl/ALSE-1/ALSE-1/EstudiantesProject/build/CMakeFiles/estudiantes_app.dir
